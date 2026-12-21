@@ -2,3 +2,4 @@ Hola
 Otra línea
 Texto corregido
 Nueva línea
+pendiente
